@@ -181,6 +181,26 @@
       "closed": false
     },
     {
+      "id": "ccsf-flex-2026",
+      "org": "City College of San Francisco",
+      "title": "All-College Flex Day workshop proposal",
+      "topic": "Business communication / collaboration",
+      "location": "San Francisco",
+      "mode": "Hybrid \u2014 Ocean Campus and virtual options",
+      "kind": "Workshop proposal",
+      "pay": "Not published",
+      "fit": "Direct match: CCSF names improve communication and community/industry partnerships among its 2026\u201327 Flex strands; Hemali\u2019s delivered business-communication, networking and consensus workshops are relevant.",
+      "requirements": "Proposal must connect to the access, equity, communication, collaboration or partnership strands. Contact the Flex team to have the proposal form re-opened; confirm presenter compensation and eligibility.",
+      "source": "https://www.ccsf.edu/about-ccsf/administration/human-resources/professional-development/flex",
+      "link": "https://www.ccsf.edu/about-ccsf/administration/human-resources/professional-development/flex",
+      "deadline": null,
+      "score": 94,
+      "category": "Confirmed",
+      "firstSeen": "2026-10-29",
+      "lastChecked": "2026-10-29",
+      "closed": false
+    },
+    {
       "id": "dublin-lead",
       "org": "Dublin Chamber of Commerce",
       "title": "Future LEAD Dublin workshops",
@@ -221,9 +241,9 @@
       "closed": false
     }
   ],
-  "refreshedAt": "2026-10-29T09:48:24.212111+00:00",
-  "confirmedAdded": 9,
-  "clientsAdded": 2,
+  "refreshedAt": "2026-10-29T09:27:56Z",
+  "confirmedAdded": 1,
+  "clientsAdded": 0,
   "baseline": true,
-  "sources": "Official recruitment/program pages checked. ALFSV opening corroborated by employer LinkedIn company post and SVCN. Unavailable: Hemali LinkedIn profile (999), original Vercel portfolio, Foothill proposal form. No profile updates inferred."
+  "sources": "Initial refresh: official CCSF Flex page checked and one new confirmed opportunity added. Existing baseline records retained. Hemali LinkedIn and original Vercel portfolio could not be independently checked via the public search tool; no profile updates inferred. Foothill proposal form remains unavailable."
 }
