@@ -42,5 +42,18 @@ const copyListingUrl=async url=>{try{if(navigator.clipboard?.writeText){await na
 const decorateSourceActions=()=>{const row=DATA.rows.find(item=>item.id===detailId()),apply=document.querySelector('.side a.primary'),source=document.querySelector('.side a.button:not(.primary)');if(!row||!apply)return;apply.href=row.source;apply.textContent='Apply now ↗';if(source){const copy=document.createElement('button');copy.className='button';copy.id='copy-url';copy.type='button';copy.textContent='Copy listing URL';copy.onclick=async()=>{const copied=await copyListingUrl(row.source),note=document.getElementById('saved-note');copy.textContent=copied?'✓ Link copied':'Copy unavailable';if(note)note.textContent=copied?'Original listing URL copied.':'Copy was blocked by the browser. Open Apply now and copy the address.';setTimeout(()=>{if(copy.isConnected)copy.textContent='Copy listing URL'},1600)};source.replaceWith(copy)}};
 const decorateDetailWithSource=decorateDetail;
 decorateDetail=function(){decorateDetailWithSource();decorateSourceActions()};
-if(detailId())decorateSourceActions();
+if(detailId()){
+  decorateSourceActions();
+  const star=document.getElementById('save');
+  if(star)star.onclick=()=>{
+    const id=detailId(),saved=!tracking[id]?.saved;
+    tracking[id]={...(tracking[id]||{}),saved};
+    saveTracking();
+    star.textContent=saved?'★ Starred':'☆ Star opportunity';
+    star.classList.toggle('active',saved);
+    star.setAttribute('aria-pressed',String(saved));
+    const row=DATA.rows.find(item=>item.id===id);
+    renderNav(row?.closed?'closed':row?.category==='Potential'?'potential':'opportunities');
+  };
+}
 </script></body></html>
