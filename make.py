@@ -1,5 +1,5 @@
 import json,pathlib,datetime
-p=pathlib.Path('/workspace/sites/hemali-opportunities')
+p=pathlib.Path(__file__).resolve().parent
 rows=[]
 def add(id,org,title,topic,location,mode,kind,pay,fit,req,source,link=None,deadline=None,score=80,category='Confirmed'):
  rows.append(dict(id=id,org=org,title=title,topic=topic,location=location,mode=mode,kind=kind,pay=pay,fit=fit,requirements=req,source=source,link=link or source,deadline=deadline,score=score,category=category,firstSeen='2026-10-29',lastChecked='2026-10-29',closed=False))
